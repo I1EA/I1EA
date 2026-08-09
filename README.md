@@ -1,11 +1,11 @@
-# 👋 Hey, I'm Imane
+#  Hey👋, I'm Imane
 
 I work at the intersection of chemistry and code.  
 I build tools that make safety data more accessible.
 
 ---
 
-## 🔬 What I've Built
+##  What I've Built 🔬
 
 **Torba** – A pesticide safety checker that helps farmers check risks, find alternatives, and understand health effects.  
 Built with Python and Streamlit.
@@ -15,7 +15,7 @@ Useful for chemists, lab workers, and anyone who reads SDS documents.
 
 ---
 
-## 🧪 MLH Global Hack Week: Agents (August 2026)
+##  MLH Global Hack Week: Agents (August 2026)
 
 - **Sidekick** – A chatbot with long-term memory  
 - **Terminal AI Helper** – A CLI tool that turns plain English into terminal commands  
@@ -26,7 +26,7 @@ Useful for chemists, lab workers, and anyone who reads SDS documents.
 
 ---
 
-## 📚My Background
+## My Background
 
 - Chemistry studies 
 - IT studies   
